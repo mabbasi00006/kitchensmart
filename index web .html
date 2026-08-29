@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KitchenSmart | Smart Tools for Every Kitchen</title>
+  <meta name="description" content="Discover practical kitchen tools and organisers that make everyday cooking easier.">
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:Arial,Helvetica,sans-serif;color:#222;background:#fafafa;line-height:1.5}
+    a{text-decoration:none;color:inherit}
+    header{background:#fff;border-bottom:1px solid #eee;position:sticky;top:0;z-index:10}
+    .nav{max-width:1100px;margin:auto;padding:16px 20px;display:flex;align-items:center;justify-content:space-between}
+    .logo{font-size:24px;font-weight:800}.logo span{color:#e85d04}
+    .nav-links{display:flex;gap:22px;font-size:14px}
+    .hero{background:#fff3e8;padding:70px 20px}
+    .hero-inner{max-width:1100px;margin:auto;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+    .badge{display:inline-block;background:#fff;padding:7px 12px;border-radius:20px;font-size:13px;margin-bottom:16px}
+    h1{font-size:52px;line-height:1.05;margin-bottom:18px}
+    .hero p{font-size:18px;color:#555;max-width:550px;margin-bottom:25px}
+    .btn{display:inline-block;background:#e85d04;color:#fff;padding:13px 22px;border-radius:8px;font-weight:700;border:0;cursor:pointer}
+    .btn.secondary{background:#222;margin-left:8px}
+    .hero-card{background:#fff;border-radius:18px;padding:35px;text-align:center;box-shadow:0 12px 35px #00000012}
+    .hero-card .emoji{font-size:100px}
+    section{max-width:1100px;margin:auto;padding:60px 20px}
+    .section-title{text-align:center;margin-bottom:35px}
+    .section-title h2{font-size:32px;margin-bottom:8px}
+    .section-title p{color:#666}
+    .products{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    .product{background:#fff;border:1px solid #eee;border-radius:14px;padding:22px}
+    .product-img{height:170px;background:#f6f6f6;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:70px;margin-bottom:18px}
+    .product h3{margin-bottom:7px}.product p{color:#666;font-size:14px;margin-bottom:14px}
+    .price{font-size:20px;font-weight:800;margin-bottom:15px}
+    .why{background:#fff}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .feature{padding:25px;border:1px solid #eee;border-radius:12px;text-align:center}
+    .feature div{font-size:35px;margin-bottom:8px}
+    .contact{background:#222;color:#fff;border-radius:18px;max-width:1060px;margin:50px auto;padding:45px 25px;text-align:center}
+    .contact p{color:#ccc;margin:8px 0 22px}
+    form{max-width:500px;margin:20px auto 0;display:grid;gap:10px;text-align:left}
+    input{padding:13px;border-radius:7px;border:1px solid #ddd;font-size:15px}
+    footer{text-align:center;padding:25px;color:#777;font-size:13px}
+    @media(max-width:750px){
+      .hero-inner{grid-template-columns:1fr}h1{font-size:40px}.products,.features{grid-template-columns:1fr}
+      .nav-links{display:none}.btn.secondary{margin-left:0;margin-top:8px}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav class="nav">
+    <a class="logo" href="#" data-track="logo_click">Kitchen<span>Smart</span></a>
+    <div class="nav-links">
+      <a href="#products" data-track="nav_products">Products</a>
+      <a href="#why" data-track="nav_why">Why Us</a>
+      <a href="#contact" data-track="nav_contact">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <span class="badge">Smart tools. Simpler kitchen.</span>
+        <h1>Make your kitchen work smarter.</h1>
+        <p>Practical kitchen tools and organisers designed to save time, space and effort every day.</p>
+        <a class="btn" href="#products" data-track="hero_shop_click">Explore Products</a>
+        <a class="btn secondary" href="#contact" data-track="hero_contact_click">Get in Touch</a>
+      </div>
+      <div class="hero-card">
+        <div class="emoji">🍳</div>
+        <h3>Everyday Kitchen Essentials</h3>
+        <p>Simple products that solve everyday kitchen problems.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="section-title">
+      <h2>Featured Products</h2>
+      <p>Our practical picks for a smarter kitchen.</p>
+    </div>
+    <div class="products">
+      <article class="product">
+        <div class="product-img">🥫</div>
+        <h3>Kitchen Storage Organiser</h3>
+        <p>Keep bottles, jars and daily essentials neatly organised.</p>
+        <div class="price">₹299</div>
+        <button class="btn product-btn" data-product="Kitchen Storage Organiser">View Product</button>
+      </article>
+      <article class="product">
+        <div class="product-img">🔪</div>
+        <h3>Multi-Purpose Chopper</h3>
+        <p>Make everyday chopping faster and easier.</p>
+        <div class="price">₹399</div>
+        <button class="btn product-btn" data-product="Multi-Purpose Chopper">View Product</button>
+      </article>
+      <article class="product">
+        <div class="product-img">🧂</div>
+        <h3>Spice Storage Rack</h3>
+        <p>Keep frequently used spices easy to find and reach.</p>
+        <div class="price">₹349</div>
+        <button class="btn product-btn" data-product="Spice Storage Rack">View Product</button>
+      </article>
+    </div>
+  </section>
+
+  <section class="why" id="why">
+    <div class="section-title">
+      <h2>Why KitchenSmart?</h2>
+      <p>Designed around real everyday kitchen needs.</p>
+    </div>
+    <div class="features">
+      <div class="feature"><div>⏱️</div><h3>Save Time</h3><p>Tools that make repetitive tasks quicker.</p></div>
+      <div class="feature"><div>📦</div><h3>Save Space</h3><p>Organisers that help you use your kitchen better.</p></div>
+      <div class="feature"><div>💡</div><h3>Smart Solutions</h3><p>Simple products with practical everyday value.</p></div>
+    </div>
+  </section>
+
+  <div class="contact" id="contact">
+    <h2>Want to know more?</h2>
+    <p>Leave your details and we'll get back to you.</p>
+    <form id="leadForm">
+      <input id="name" type="text" placeholder="Your name" required>
+      <input id="email" type="email" placeholder="Your email" required>
+      <button class="btn" type="submit" data-track="lead_form_submit">Send Enquiry</button>
+    </form>
+  </div>
+</main>
+
+<footer>© 2026 KitchenSmart. Practice website for marketing analytics.</footer>
+
+<script>
+  // These events are intentionally simple so we can later track them with GTM + GA4.
+  document.querySelectorAll('[data-track]').forEach(function(el){
+    el.addEventListener('click', function(){
+      console.log('Marketing event:', el.dataset.track);
+    });
+  });
+
+  document.querySelectorAll('.product-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      console.log('Product click:', btn.dataset.product);
+      alert('Product selected: ' + btn.dataset.product);
+    });
+  });
+
+  document.getElementById('leadForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    console.log('Lead form submitted');
+    alert('Thank you! Your enquiry has been recorded for our practice project.');
+    this.reset();
+  });
+</script>
+
+</body>
+</html>
